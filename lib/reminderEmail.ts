@@ -13,7 +13,7 @@ di-BLACKLIST dari event-event selanjutnya, dan kami akan membuat post di @mlytfe
 akun-akun yang tidak mengumpulkan hadiah tanpa kabar. Blacklist akan kami buat berdasarkan yume yang kalian daftarkan juga.</p>
 <p>Untuk rekap penerima anda sekaligus link drive silahkan cek email sebelumnya. Tolong dicatat
 bahwa drive hanya bisa dibuka oleh email terdaftar.</p>
-<p>Jangan lupa konfirmasi di link ini bila sudah mengumphlkan: <a href="${escapeHtml(confirmUrl)}">${escapeHtml(confirmUrl)}</a></p>
+<p>Jangan lupa konfirmasi di link ini bila sudah mengumpulkan: <a href="${escapeHtml(confirmUrl)}">${escapeHtml(confirmUrl)}</a></p>
 <p>Jika ada pertanyaan atau perkara silahkan reply email ini atau hubungi ${escapeHtml(ADMIN_CONTACT_HANDLE)}.</p>
 <p>Happy gifting! \u{1F496}</p>
 `.trim();
