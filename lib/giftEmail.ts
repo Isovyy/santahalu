@@ -3,7 +3,7 @@ import { escapeHtml } from "@/lib/emailHtml";
 
 export const GIFT_EMAIL_SUBJECT = "SANTAHALU26: YOU HAVE RECEIVED A GIFT!!";
 
-export const POST_EVENT_ANNOUNCEMENT_URL = "https://x.com/mlytfess/postsantahalu26";
+export const POST_EVENT_ANNOUNCEMENT_URL = "https://x.com/mlytfess/status/2135652087069642891?a=BkWB9CTtRn5GTIUnnPg&s=61";
 
 // Sent to the receiver (not the giver), pointing at their own Drive folder
 // where their giver uploaded the gift.
